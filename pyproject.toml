@@ -12,6 +12,7 @@ dependencies = [
     "pydantic-settings>=2.3",  # typed config (replaces Hydra)
     "fastapi>=0.111",          # API layer
     "uvicorn[standard]>=0.30",  # ASGI server
+    "python-multipart>=0.0.9",
     "qdrant-client>=1.9",      # the one vector store, runs in Docker
     "sentence-transformers>=3.0",  # local embeddings + cross-encoder rerank
     "rank-bm25>=0.2.2",        # sparse retrieval for the hybrid path
