@@ -1,0 +1,33 @@
+{"query": "What is an LLM?", "positive_chunk_ids": ["chunk_bb016ce1d1c24878"]}
+{"query": "What is self-attention in the transformer architecture?", "positive_chunk_ids": ["chunk_1627f894c4a0a4a6"]}
+{"query": "What inference parameters control text generation (temperature, top-k, top-p)?", "positive_chunk_ids": ["chunk_b66a3670ab51d80d", "chunk_2796464b13247345"]}
+{"query": "What is RAG and why do LLMs need it?", "positive_chunk_ids": ["chunk_5bca26cbb1c5b95f"]}
+{"query": "What is RLHF?", "positive_chunk_ids": ["chunk_00cc44951a5a3b23"]}
+{"query": "What are the three fundamental limits of LLMs?", "positive_chunk_ids": ["chunk_3f40a2dba4c67ea7"]}
+{"query": "What is the difference between encoder-only, decoder-only, and encoder-decoder models?", "positive_chunk_ids": ["chunk_1dee8a733ae48600"]}
+{"query": "What is the ReAct framework?", "positive_chunk_ids": ["chunk_422383f986974d2c"]}
+{"query": "What is pre-training and how is it done?", "positive_chunk_ids": ["chunk_6350d4af972ddcba", "chunk_7488bbd605b94676"]}
+{"query": "What is fine-tuning a language model?", "positive_chunk_ids": ["chunk_5c4900ca956c10bf", "chunk_7488bbd605b94676"]}
+{"query": "What is instruction fine-tuning?", "positive_chunk_ids": ["chunk_9abc52207cc8e57e", "chunk_51b057ddc152f1f1"]}
+{"query": "What is LoRA and how does it reduce trainable parameters?", "positive_chunk_ids": ["chunk_722569178df9ecec", "chunk_f2d4add41b8e6184"]}
+{"query": "What is PEFT (parameter-efficient fine-tuning)?", "positive_chunk_ids": ["chunk_10752c72bc0cf60b", "chunk_875955cb50e6215a"]}
+{"query": "What is quantization and what are FP16, BF16, and INT8?", "positive_chunk_ids": ["chunk_5242cd221d38a7d6", "chunk_2fbc6fd5958f79f7"]}
+{"query": "What is catastrophic forgetting?", "positive_chunk_ids": ["chunk_bc1d71fe8779ea26"]}
+{"query": "What is prompt engineering?", "positive_chunk_ids": ["chunk_fde9fed1fcfcfc1f"]}
+{"query": "What is in-context learning / few-shot prompting?", "positive_chunk_ids": ["chunk_fc98d2340afca7b7"]}
+{"query": "What is chain-of-thought prompting?", "positive_chunk_ids": ["chunk_cc5e6065c7a02c9c"]}
+{"query": "What is the generative AI project lifecycle?", "positive_chunk_ids": ["chunk_58410fe5f86b01f8"]}
+{"query": "What are scaling laws and the Chinchilla result?", "positive_chunk_ids": ["chunk_b5207da68e3d0b9e", "chunk_205640f0cb240f95"]}
+{"query": "What is a context window?", "positive_chunk_ids": ["chunk_1e3c96de33d53c94"]}
+{"query": "What is a token and tokenization?", "positive_chunk_ids": ["chunk_6b52a82fcb808646"]}
+{"query": "What is an embedding?", "positive_chunk_ids": ["chunk_b9d51a1af31052d1"]}
+{"query": "What is cosine similarity used for in retrieval?", "positive_chunk_ids": ["chunk_94262f770cef022e", "chunk_07b38a0817a65445"]}
+{"query": "What is chunking and why is it needed?", "positive_chunk_ids": ["chunk_3420bf975fab1d83"]}
+{"query": "What is a vector database?", "positive_chunk_ids": ["chunk_8a2ce2de4d9675d9"]}
+{"query": "What is semantic search?", "positive_chunk_ids": ["chunk_6b8fce21c61db1eb"]}
+{"query": "How does the retrieval step in RAG work?", "positive_chunk_ids": ["chunk_b93a74285e617c2e", "chunk_fa399ad77f9fce1c"]}
+{"query": "What is hallucination in LLMs?", "positive_chunk_ids": ["chunk_6719ec1205e348f7", "chunk_42b6aea0f90754f1"]}
+{"query": "What is a reward model in RLHF?", "positive_chunk_ids": ["chunk_9d8f9328d8a8cac5", "chunk_68ae0471ab699329"]}
+{"query": "What is PPO used for in RLHF?", "positive_chunk_ids": ["chunk_922ec6acb16988f8", "chunk_7b898fb655292fc9"]}
+{"query": "What is a knowledge cutoff?", "positive_chunk_ids": ["chunk_dededca0c581cfa1", "chunk_4002860978cf741a"]}
+{"query": "What is an agent in the context of LLMs?", "positive_chunk_ids": ["chunk_bd77a0809b3de425"]}

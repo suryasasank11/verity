@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Secrets
+.env
+
+# Data (keep the folders via .gitkeep, ignore the contents)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Model artifacts and reports (large / generated)
+artifacts/
+*.bin
+*.safetensors
+*.pt
+*.dll
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
