@@ -1,9 +1,8 @@
 """End-to-end reranker fine-tune: mine pairs -> LoRA-train -> before/after eval.
 Run with Qdrant up and the index populated."""
 from verity.api.dependencies import build_components
-from verity.finetune.pairs import load_labels, build_training_examples
-from verity.finetune.train_reranker import train_reranker, TrainConfig
-from verity.finetune.eval_reranker import compare
+from verity.finetune.pairs import build_training_examples, load_labels
+from verity.finetune.train_reranker import TrainConfig, train_reranker
 from verity.retrieval.rerank import CrossEncoderReranker
 
 # 1. Load gold + build a chunk lookup from the live index

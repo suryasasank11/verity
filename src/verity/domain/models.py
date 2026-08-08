@@ -10,7 +10,7 @@ later without touching business logic.
 from __future__ import annotations
 
 import hashlib
-from enum import StrEnum          
+from enum import StrEnum
 
 from pydantic import BaseModel, ConfigDict, Field, computed_field
 

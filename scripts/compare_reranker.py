@@ -1,7 +1,7 @@
 """Run the eval set twice (reranker ON vs OFF) in one process and write a
 single side-by-side comparison HTML. No .env edits, no restarts."""
-from statistics import mean
 from pathlib import Path
+from statistics import mean
 
 from verity.api.dependencies import build_components
 from verity.evaluation.runner import EvalCase, EvalRunner

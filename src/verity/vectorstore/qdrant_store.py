@@ -12,12 +12,13 @@ be rebuilt into a full domain object.
 from __future__ import annotations
 
 import uuid
+from collections.abc import Iterator
 
 from qdrant_client import QdrantClient, models
 
 from verity.domain.models import Chunk, DocumentMetadata, RetrieverKind, ScoredChunk
 from verity.vectorstore.base import VectorStore
-from collections.abc import Iterator
+
 # Fixed namespace so chunk_id -> point_id is stable across processes/runs.
 _POINT_NAMESPACE = uuid.UUID("6ba7b810-9dad-11d1-80b4-00c04fd430c8")
 
