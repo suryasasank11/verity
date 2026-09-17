@@ -1,7 +1,7 @@
 """Offline unit tests for the non-API layers."""
-from verity.domain.models import Chunk, Document, DocumentMetadata
-from verity.finetune.eval_reranker import mrr_at_k, ndcg_at_k
+from verity.domain.models import Chunk, DocumentMetadata, Document
 from verity.ingestion.cleaning import clean_and_dedup
+from verity.finetune.eval_reranker import mrr_at_k, ndcg_at_k
 
 
 def test_content_addressed_ids_stable():
